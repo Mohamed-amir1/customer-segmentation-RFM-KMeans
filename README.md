@@ -55,7 +55,9 @@ Each customer is represented using:
 
 - Algorithm: K-Means Clustering  
 - Feature Scaling: StandardScaler  
-- Optimal clusters selected using Elbow Method  
+- Optimal clusters selected using Elbow Method
+
+
 
 ---
 
@@ -82,9 +84,14 @@ These insights can be used for:
 
 ## 📊 Visualizations
 
-- Elbow Method Plot  
-- Customer Segments Distribution  
-- Cluster Analysis (RFM averages)  
+- Elbow Method Plot
+-  <img width="716" height="452" alt="image" src="https://github.com/user-attachments/assets/25bf3f19-85ba-4373-84c7-8ae7013939e6" />
+- Customer Segments Distribution
+- <img width="642" height="455" alt="image" src="https://github.com/user-attachments/assets/69809e91-c710-4241-89d8-523a5c79dd39" />
+
+- Cluster Analysis (RFM averages)
+- <img width="347" height="188" alt="image" src="https://github.com/user-attachments/assets/83ec5d7d-fc59-4bb6-ac2b-9a03b496b958" />
+
 
 ---
 
