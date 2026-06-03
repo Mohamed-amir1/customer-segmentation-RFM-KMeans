@@ -10,6 +10,7 @@ The goal is to understand customer behavior and group them into meaningful segme
 
 ## 📊 Dataset
 The dataset used in this project is compressed due to its large size.
+
 The dataset file is stored as a compressed file (.zip) in the repository.
 
 The dataset contains transactional data from an online retail store, including:
